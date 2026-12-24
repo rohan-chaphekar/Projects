@@ -9,6 +9,8 @@ Quick summary on Projects:
 
 **Russell 3000 Quant Analysis based on Earnings**: Earnings-surprise event study (C++)
 
+**SOFR Curve**: SOFR OIS curve bootstrap, swap pricing, key-rate PV01, PCA hedging, validated against QuantLib (Python)
+
 **VaR - Market Risk**: VaR, ES, backtesting and stress testing (Python)
 
 **XVA Pricing** - Interest rate Swap: CVA, DVA, FVA, MVA for a swap (Python)

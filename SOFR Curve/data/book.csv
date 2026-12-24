@@ -1,0 +1,6 @@
+name,maturity,side,notional_mm,fixed_rate_pct
+REC_2Y,2Y,receive,150,4.100
+REC_5Y,5Y,receive,100,3.850
+REC_JUN33,2033-06-15,receive,50,4.100
+PAY_10Y,10Y,pay,75,4.500
+PAY_30Y,30Y,pay,25,4.400
